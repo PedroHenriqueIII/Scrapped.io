@@ -1,0 +1,39 @@
+# Database
+sqlalchemy
+psycopg2-binary
+alembic
+
+# Cache & Queue
+redis
+celery
+
+# Web Framework
+fastapi
+uvicorn
+python-multipart
+pydantic
+pydantic-settings
+
+# Auth
+python-jose[cryptography]
+passlib[bcrypt]
+
+# Scraping
+playwright
+undetected-playwright
+scrapy
+playwright-stealth
+beautifulsoup4
+lxml
+
+# AI & Extraction
+ollama
+
+# Monitoring
+prometheus-client
+pybreaker
+
+# Utilities
+python-dotenv
+httpx
+aiohttp
